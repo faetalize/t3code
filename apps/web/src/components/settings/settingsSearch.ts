@@ -409,6 +409,12 @@ export const SETTINGS_SEARCH_ITEMS = [
     searchTerms: [msg("latex tex katex equations formulas markdown")],
   },
   {
+    id: "thread-sidebar-side",
+    title: msg("Sidebar position"),
+    to: "/settings/appearance",
+    searchTerms: ["threads left right move sidebar side"],
+  },
+  {
     id: "panel-animations",
     title: msg("Panel animations"),
     to: "/settings/appearance",
